@@ -11,8 +11,8 @@ export const companyInfo = {
   name: "Next Cushion Works",
   tagline: "Transform Your Ride",
   about: "Premium car seat customization and design services. We turn your vision into reality with professional quality and attention to detail.",
-  email: "contact@nexara.com",
-  whatsapp: "+94701234567",
+  email: "kassameera.1987@gmail.com",
+  whatsapp: "+94766264957",
   hours: "Mon-Fri 9am-6pm, Sat 10am-4pm, Closed Sunday"
 };
 

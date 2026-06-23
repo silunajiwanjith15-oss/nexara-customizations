@@ -36,7 +36,7 @@ export default function Home() {
             {products.slice(0, 2).map((product) => (
               <div
                 key={product.id}
-                className="bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition border border-gray-200 relative"
+                className="bg-white rounded-lg overflow-hidden hover:shadow-2xl transition border border-gray-200 relative"
               >
                 {/* SUZUKI Badge */}
                 {product.brand && (

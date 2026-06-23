@@ -47,7 +47,7 @@ export default function ImageCarousel() {
   return (
     <section className="w-full py-8 px-4 md:py-16 md:px-6 bg-white">
       <div className="max-w-5xl mx-auto">
-        {/* Carousel Container - BIGGER */}
+        {/* Carousel Container */}
         <div className="relative w-full h-72 sm:h-96 md:h-[550px] lg:h-[650px] rounded-lg overflow-hidden shadow-2xl">
           {/* Images */}
           {images.map((image, index) => (
@@ -102,7 +102,7 @@ export default function ImageCarousel() {
           </div>
         </div>
 
-        {/* Call to Action Button - ONLY */}
+        {/* Call to Action Button */}
         <div className="mt-10 md:mt-14 text-center">
           <Link
             href="/booking"

@@ -1,11 +1,29 @@
-export const products = [
+interface Product {
+  id: number;
+  name: string;
+  description: string;
+  image: string;
+  colors: string[];
+  brand?: string;
+}
+
+export const companyInfo = {
+  name: "Next Cushion Works",
+  tagline: "Transform Your Ride",
+  about: "Premium car seat customization and design services. We turn your vision into reality with professional quality and attention to detail.",
+  email: "contact@nexara.com",
+  whatsapp: "+94701234567",
+  hours: "Mon-Fri 9am-6pm, Sat 10am-4pm, Closed Sunday"
+};
+
+export const products: Product[] = [
   {
     id: 1,
     name: "Beige & Black Seat Covers",
     description: "Premium comfort with elegant beige and black design. Perfect for any vehicle.",
     image: "/seat-cover-1.png",
     colors: ["Beige & Black"],
-    brand: "SUZUKI"  // ← ADD THIS
+    brand: "SUZUKI"
   },
   {
     id: 2,
@@ -13,7 +31,7 @@ export const products = [
     description: "Bold and stylish red with black accents. Premium quality leather material.",
     image: "/seat-cover-2.png",
     colors: ["Red & Black"],
-    brand: "SUZUKI"  // ← ADD THIS
+    brand: "SUZUKI"
   },
   {
     id: 3,
@@ -21,7 +39,7 @@ export const products = [
     description: "Modern grey and black combination. Professional and sleek design.",
     image: "/seat-cover-3.png",
     colors: ["Grey & Black"],
-    brand: "SUZUKI"  // ← ADD THIS
+    brand: "SUZUKI"
   },
   {
     id: 4,
@@ -29,10 +47,8 @@ export const products = [
     description: "Luxurious brown leather with black details. Premium craftsmanship.",
     image: "/seat-cover-4.png",
     colors: ["Brown & Black"],
-    brand: "SUZUKI"  // ← ADD THIS
+    brand: "SUZUKI"
   },
-
-
   {
     id: 6,
     name: "Black & Beige Mazda Covers",

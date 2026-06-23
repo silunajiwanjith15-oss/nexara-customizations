@@ -30,7 +30,7 @@ export default function Booking() {
 
     const message = `Hello! I want to book an appointment:\n\nName: ${formData.name}\nEmail: ${formData.email}\nPhone: ${formData.phone}\nService: ${formData.service}\nDate: ${formData.date}\nTime: ${formData.time}\nMessage: ${formData.message}`;
 
-    const whatsappUrl = `https://wa.me/94701234567?text=${encodeURIComponent(message)}`;
+    const whatsappUrl = `https://wa.me/94766264957?text=${encodeURIComponent(message)}`;
     window.open(whatsappUrl, '_blank');
 
     setSubmitted(true);

@@ -39,7 +39,7 @@ export default function About() {
               <h3 className="text-3xl font-bold mb-4">Contact Information</h3>
               <p className="text-lg mb-2">📧 Email: {companyInfo.email}</p>
               <p className="text-lg mb-2">📱 WhatsApp: {companyInfo.whatsapp}</p>
-              <p className="text-lg mb-6">📍 Instagram: {companyInfo.instagram}</p>
+
               <p className="text-gray-300 mb-6">🕐 {companyInfo.hours}</p>
               <Link
                 href="/booking"

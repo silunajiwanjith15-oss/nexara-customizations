@@ -1,6 +1,8 @@
 import Link from 'next/link';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
+import ImageCarousel from '@/components/ImageCarousel';
+import Image from 'next/image';
 import { companyInfo, products } from '@/data/dummyData';
 
 export default function Home() {
@@ -22,24 +24,51 @@ export default function Home() {
           </div>
         </section>
 
+        {/* Image Carousel */}
+        <ImageCarousel />
+
         {/* Featured Products */}
         <section className="max-w-6xl mx-auto py-16 px-6">
-          <h2 className="text-4xl font-bold mb-12 text-center text-black">Our Services</h2>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            {products.map((product) => (
-              <div key={product.id} className="bg-white rounded-lg shadow-lg p-6 hover:shadow-xl transition border border-gray-200">
-                <div className="bg-gray-300 h-48 rounded-lg mb-4 flex items-center justify-center">
-                  <span className="text-gray-600 text-lg">{product.name}</span>
+          <h2 className="text-4xl font-bold mb-12 text-center text-black">
+            Our Featured Products
+          </h2>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-12">
+            {products.slice(0, 2).map((product) => (
+              <div
+                key={product.id}
+                className="bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition border border-gray-200 relative"
+              >
+                {/* SUZUKI Badge */}
+                {product.brand && (
+                  <div className="absolute top-4 right-4 bg-red-600 text-white px-4 py-2 rounded-lg font-bold text-sm z-10">
+                    {product.brand}
+                  </div>
+                )}
+
+                {/* Product Image */}
+                <div className="bg-white h-64 flex items-center justify-center overflow-hidden">
+                  <Image
+                    src={product.image}
+                    alt={product.name}
+                    width={300}
+                    height={256}
+                    className="object-contain h-full w-full"
+                  />
                 </div>
-                <h3 className="text-xl font-bold mb-2 text-black">{product.name}</h3>
-                <p className="text-gray-600 mb-4">{product.description}</p>
-                <p className="text-2xl font-bold text-black mb-4">{product.price}</p>
-                <Link
-                  href="/booking"
-                  className="w-full block bg-black hover:bg-gray-900 text-white py-2 rounded-lg text-center transition font-semibold"
-                >
-                  Book Now
-                </Link>
+
+                {/* Product Info */}
+                <div className="p-6">
+                  <h3 className="text-xl font-bold mb-2 text-black">
+                    {product.name}
+                  </h3>
+                  <p className="text-gray-600 mb-6">{product.description}</p>
+                  <Link
+                    href="/products"
+                    className="w-full block bg-black hover:bg-gray-900 text-white py-3 rounded-lg text-center transition font-semibold"
+                  >
+                    View All Products
+                  </Link>
+                </div>
               </div>
             ))}
           </div>
